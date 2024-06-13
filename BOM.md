@@ -1,6 +1,12 @@
-_Aside from the 3 metal body parts that are to be CNC'd, there are a couple of hardware bits that is needed to be used to complete the extruder._
+# CNC
+| Part | Quantity |
+| :---         |     :---      |
+| Body  | 1    |
+| Arm    | 1       |
+| Back   | 1      |
 
 # Hardware
+_Aside from the 3 metal body parts that are to be CNC'd, there are a couple of hardware bits that is needed to be used to complete the extruder._
 | Part | Quantity | Link(s) |
 | :---         |     :---      |          :--- |
 | M3*20 BHCS   | 1    | https://s.click.aliexpress.com/e/_DdpaGEr  |
